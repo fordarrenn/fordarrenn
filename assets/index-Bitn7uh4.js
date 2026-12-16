@@ -332,117 +332,79 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                         mt-1\r
                         text-neutral-200\r
                         leading-8\r
-                    `,children:`Make sure to check out my projects and get in touch if you need!`})]})})}function zi(){return(0,N.jsxs)(N.Fragment,{children:[(0,N.jsx)(Pi,{}),(0,N.jsx)(I,{}),(0,N.jsx)(Fi,{}),(0,N.jsx)(Ri,{})]})}var Bi=`/fordarrenn/assets/website_preview-DOQJ9dFF.PNG`,Vi=`/fordarrenn/assets/dartplex_cinemas-DYoS-mLV.png`,Hi=`/fordarrenn/assets/dartplex_presentation_preview-5SO1ijey.PNG`,Ui=`/fordarrenn/assets/dartflix_streaming-DXrqJ3GY.png`,Wi=[{title:`This Website`,image:Bi,images:[Bi],description:`A modern responsive portfolio built using React and Tailwind CSS.`,tech:[`React`,`Tailwind CSS`],status:`Successfully Deployed`,github:`https://github.com/fordarrenn/fordarrenn`,demo:`#`,presentation:`#`},{title:`DartFlix Streaming`,image:Ui,images:[Ui,F,`/fordarrenn/assets/dartflix-HD7BZpzP.jpeg`],description:`A streaming platform built with HTML, CSS, and JavaScript. Using the combination of Node.js, Express, and SQL integration. The continuation and revamp of DartPlex Cinemas.`,tech:[`Node.js`,`JavaScript`,`HTML`,`CSS`,`SQL`,`Express`],status:`Successfully Deployed - Discontinued`,github:`https://github.com/EL-43/DartFlix-Streaming`,demo:`https://dartflix.up.railway.app/`,presentation:`https://canva.link/o0hn1eh8vgb5pwr`},{title:`DartPlex Cinemas`,image:Vi,images:[Vi,Hi],description:`A cinema booking platform integrated with a real-time database using Node.js, Express, and SQL.`,tech:[`Node.js`,`JavaScript`,`HTML`,`CSS`,`SQL`,`Express`],status:`Successfully Deployed - Discontinued`,github:`https://github.com/EL-43/DartPlex-Cinemas`,demo:`https://dartplex-cinemas.up.railway.app/index`,presentation:`https://canva.link/7n1lbxfgx4ggzo7`}];function Gi(){let[e,t]=(0,x.useState)({open:!1,url:``}),[n,r]=(0,x.useState)({}),i=e=>{t({open:!0,url:e})},a=()=>{window.open(e.url,`_blank`,`noopener,noreferrer`),t({open:!1,url:``})},o=()=>{t({open:!1,url:``})},s=e=>{r(t=>{let n=Wi[e]?.images?.length||1,r=t[e]||0;return{...t,[e]:(r+1)%n}})},c=e=>{r(t=>{let n=Wi[e]?.images?.length||1,r=t[e]||0;return{...t,[e]:(r-1+n)%n}})};return(0,N.jsxs)(`section`,{className:`\r
-        min-h-screen \r
-        bg-black \r
-        text-white \r
-        px-8 \r
+                    `,children:`Make sure to check out my projects and get in touch if you need!`})]})})}function zi(){return(0,N.jsxs)(N.Fragment,{children:[(0,N.jsx)(Pi,{}),(0,N.jsx)(I,{}),(0,N.jsx)(Fi,{}),(0,N.jsx)(Ri,{})]})}var Bi=`/fordarrenn/assets/dartplex_cinemas-DYoS-mLV.png`,Vi=`/fordarrenn/assets/dartplex_presentation_preview-5SO1ijey.PNG`,Hi=`/fordarrenn/assets/dartflix_streaming-DXrqJ3GY.png`,Ui=`/fordarrenn/assets/dartflix-HD7BZpzP.jpeg`,Wi=`/fordarrenn/assets/website_preview-DOQJ9dFF.PNG`,Gi=`/fordarrenn/assets/itvart1-Dh2O3okj.png`,Ki=`/fordarrenn/assets/itvart2-BUr2OGN2.png`,qi=`/fordarrenn/assets/itvprev1-ChHOjgFK.png`,Ji=`/fordarrenn/assets/itvprev2-B2bPS2SA.png`,Yi=`/fordarrenn/assets/itvprev3-DqmkzICy.png`,Xi=`/fordarrenn/assets/itvprev4-BDmzD22g.png`,Zi=`/fordarrenn/assets/Presentasi_IntoTheVoid_New%20(Original)-CMldLpOB.pdf`,Qi=`/fordarrenn/assets/iconiclogo-Cul3mioI.png`,$i=`/fordarrenn/assets/iconicppt-BC8XyaH5.png`,ea=[{id:`pro-1`,title:`DartPlex Cinemas`,image:Bi,images:[Bi,Vi],description:`A cinema booking platform integrated with a real-time database using Node.js, Express, and SQL.`,tech:[`Node.js`,`JavaScript`,`HTML`,`CSS`,`SQL`,`Express`,`Team Project`],status:`Successfully Deployed - Discontinued`,github:`https://github.com/EL-43/DartPlex-Cinemas`,demo:`https://dartplex-cinemas.up.railway.app/index`,presentation:`https://canva.link/7n1lbxfgx4ggzo7`},{id:`pro-2`,title:`DartFlix Streaming`,image:Hi,images:[Hi,F,Ui],description:`A streaming platform built with HTML, CSS, and JavaScript. Using the combination of Node.js, Express, and SQL integration. The continuation and revamp of DartPlex Cinemas.`,tech:[`Node.js`,`JavaScript`,`HTML`,`CSS`,`SQL`,`Express`,`Team Project`],status:`Successfully Deployed - Discontinued`,github:`https://github.com/EL-43/DartFlix-Streaming`,demo:`https://dartflix.up.railway.app/`,presentation:`https://canva.link/o0hn1eh8vgb5pwr`},{id:`pro-3`,title:`Personal Website`,image:Wi,images:[Wi],description:`A modern responsive portfolio built using React and Tailwind CSS.`,tech:[`React`,`Tailwind CSS`,`Personal Project`],status:`Successfully Deployed`,github:`https://github.com/fordarrenn/fordarrenn`,demo:`#`,presentation:`#`},{id:`pro-4`,title:`IntoTheVoid Game Project`,image:Gi,images:[Gi,Ki,qi,Ji,Yi,Xi],description:`A game project called IntoTheVoid, made with Unity, focusing on 3D adventure and horror themes`,tech:[`Unity`,`C#`,`Blender`,`Animation`,`Team Project`],status:`In Progress`,github:`https://github.com/fordarrenn/IntoTheVoid`,demo:`https://darren2umn.itch.io/intothevoid`,presentation:Zi},{id:`pro-5`,title:`ICONIC Application`,image:$i,images:[$i,Qi,`/fordarrenn/assets/iconicprev1-VWmWuUW4.png`,`/fordarrenn/assets/iconicprev2-DR08pMp7.png`,`/fordarrenn/assets/iconicprev3-BE_d4aQB.png`,`/fordarrenn/assets/iconicprev4-Cw8qPxLe.png`],description:`An application called ICONIC, made with Android Studio, focusing on connection and social interaction.`,tech:[`Android Studio`,`Kotlin`,`Supabase`,`Room Database`,`Tokenized Authentication`,`Team Project`],status:`Successfully Released`,github:`https://github.com/fordarrenn/IconicApp`,demo:`https://youtu.be/fbNhJC7h3WA`,presentation:`/fordarrenn/assets/Presentasi_MAP%20(Original)-BHjw7mvR.pdf`}];function ta({project:e,onOpenExternal:t}){let n=Array.isArray(e.images)&&e.images.length>0?e.images:[e.image],[r,i]=(0,x.useState)(0);return(0,N.jsxs)(`div`,{className:`\r
+        bg-neutral-900 rounded-3xl overflow-hidden shadow-xl\r
+        hover:scale-[1.02] duration-300 grid md:grid-cols-2 items-center\r
+      `,children:[(0,N.jsxs)(`div`,{className:`relative bg-black/40`,children:[(0,N.jsx)(`img`,{src:n[r],alt:e.title,draggable:!1,className:`w-full h-96 object-contain object-center`}),n.length>1&&(0,N.jsxs)(N.Fragment,{children:[(0,N.jsx)(`button`,{onClick:()=>i(e=>(e-1+n.length)%n.length),className:`absolute left-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black/80 rounded-full w-10 h-10 text-2xl`,"aria-label":`Previous image for ${e.title}`,children:`❮`}),(0,N.jsx)(`button`,{onClick:()=>i(e=>(e+1)%n.length),className:`absolute right-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black/80 rounded-full w-10 h-10 text-2xl`,"aria-label":`Next image for ${e.title}`,children:`❯`}),(0,N.jsx)(`div`,{className:`absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2`,children:n.map((e,t)=>(0,N.jsx)(`span`,{className:`h-2.5 w-2.5 rounded-full ${t===r?`bg-red-500`:`bg-white/40`}`},t))})]})]}),(0,N.jsxs)(`div`,{className:`p-10 flex flex-col`,children:[(0,N.jsx)(`h2`,{className:`text-4xl font-bold`,children:e.title}),(0,N.jsx)(`p`,{className:`mt-6 text-gray-400 leading-8`,children:e.description}),(0,N.jsx)(`p`,{className:`mt-6 text-yellow-500 leading-8`,children:e.status?`Status: ${e.status}`:`Status: [Unknown]`}),(0,N.jsx)(`div`,{className:`flex flex-wrap gap-3 mt-8`,children:(e.tech||[]).map((e,t)=>(0,N.jsx)(`span`,{className:`bg-red-600 px-4 py-2 rounded-full text-sm`,children:e},t))}),(0,N.jsxs)(`div`,{className:`flex flex-wrap gap-5 mt-10`,children:[e.demo&&e.demo!==`#`&&(0,N.jsx)(`button`,{onClick:()=>t(e.demo),className:`bg-red-600 hover:bg-red-700 px-3 py-3 rounded-xl cursor-pointer`,children:`Demo`}),e.github&&e.github!==`#`&&(0,N.jsx)(`button`,{onClick:()=>t(e.github),className:`border border-gray-500 hover:bg-white hover:text-black px-3 py-3 rounded-xl transition cursor-pointer`,children:`GitHub`}),e.presentation&&e.presentation!==`#`&&(0,N.jsx)(`button`,{onClick:()=>t(e.presentation),className:`border border-gray-500 hover:bg-white hover:text-black px-3 py-3 rounded-xl transition cursor-pointer`,children:`Presentation`})]})]})]})}function na(){let[e,t]=(0,x.useState)({open:!1,url:``}),n=e=>{t({open:!0,url:e})},r=()=>{window.open(e.url,`_blank`,`noopener,noreferrer`),t({open:!1,url:``})},i=()=>{t({open:!1,url:``})};return(0,N.jsxs)(`section`,{className:`\r
+        min-h-screen\r
+        bg-black\r
+        text-white\r
+        px-8\r
         py-24\r
     `,children:[(0,N.jsxs)(`div`,{className:`\r
-            max-w-7xl \r
+            max-w-7xl\r
             mx-auto\r
         `,children:[(0,N.jsxs)(`div`,{className:`\r
-                text-center \r
+                text-center\r
                 mb-20\r
             `,children:[(0,N.jsx)(`h1`,{className:`\r
-                    text-3xl \r
-                    font-bold \r
+                    text-3xl\r
+                    font-bold\r
                     tracking-[3px]\r
                 `,children:`PROJECTS`}),(0,N.jsx)(`p`,{className:`\r
-                    text-gray-400 \r
-                    mt-2 \r
-                    max-w-2xl \r
+                    text-gray-400\r
+                    mt-2\r
+                    max-w-2xl\r
                     mx-auto\r
-                `,children:`Here are some of the projects that I've worked on, feel free to check them out!`})]}),(0,N.jsx)(`div`,{className:`space-y-14`,children:Wi.map((e,t)=>{let r=Array.isArray(e.images)&&e.images.length>0?e.images:[e.image],a=n[t]||0;return(0,N.jsxs)(`div`,{className:`\r
-                            bg-neutral-900 \r
-                            rounded-3xl \r
-                            overflow-hidden \r
-                            shadow-xl \r
-                            hover:scale-[1.02] \r
-                            duration-300 \r
-                            grid \r
-                            md:grid-cols-2\r
-                            items-center`,children:[(0,N.jsxs)(`div`,{className:`relative bg-black/40`,children:[(0,N.jsx)(`img`,{src:r[a],alt:e.title,draggable:!1,className:`\r
-                                    w-full \r
-                                    h-96 \r
-                                    object-contain\r
-                                    object-center\r
-                                    items-center`}),r.length>1&&(0,N.jsxs)(N.Fragment,{children:[(0,N.jsx)(`button`,{onClick:()=>c(t),className:`absolute left-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black/80 rounded-full w-10 h-10 text-2xl`,"aria-label":`Previous image for ${e.title}`,children:`❮`}),(0,N.jsx)(`button`,{onClick:()=>s(t),className:`absolute right-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black/80 rounded-full w-10 h-10 text-2xl`,"aria-label":`Next image for ${e.title}`,children:`❯`}),(0,N.jsx)(`div`,{className:`absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2`,children:r.map((e,t)=>(0,N.jsx)(`span`,{className:`h-2.5 w-2.5 rounded-full ${t===a?`bg-red-500`:`bg-white/40`}`},t))})]})]}),(0,N.jsxs)(`div`,{className:`p-10 flex flex-col`,children:[(0,N.jsx)(`h2`,{className:`text-4xl font-bold`,children:e.title}),(0,N.jsx)(`p`,{className:`mt-6 text-gray-400 leading-8`,children:e.description}),(0,N.jsx)(`p`,{className:`mt-6 text-yellow-500 leading-8`,children:e.status?`Status: ${e.status}`:`Status: [Unknown]`}),(0,N.jsx)(`div`,{className:`flex flex-wrap gap-3 mt-8`,children:(e.tech||[]).map((e,t)=>(0,N.jsx)(`span`,{className:`bg-red-600 px-4 py-2 rounded-full text-sm`,children:e},t))}),(0,N.jsxs)(`div`,{className:`flex flex-wrap gap-5 mt-10`,children:[e.demo!=`#`&&(0,N.jsx)(`button`,{onClick:()=>i(e.demo),className:`\r
-                                            bg-red-600 \r
-                                            hover:bg-red-700 \r
-                                            px-3\r
-                                            py-3 \r
-                                            rounded-xl \r
-                                            cursor-pointer\r
-                                    `,children:`Demo`}),e.github!=`#`&&(0,N.jsx)(`button`,{onClick:()=>i(e.github),className:`\r
-                                            border\r
-                                            border-gray-500 \r
-                                            hover:bg-white \r
-                                            hover:text-black \r
-                                            px-3\r
-                                            py-3 \r
-                                            rounded-xl \r
-                                            transition \r
-                                            cursor-pointer\r
-                                    `,children:`GitHub`}),e.presentation!=`#`&&(0,N.jsx)(`button`,{onClick:()=>i(e.presentation),className:`\r
-                                            border\r
-                                            border-gray-500 \r
-                                            hover:bg-white \r
-                                            hover:text-black \r
-                                            px-3\r
-                                            py-3\r
-                                            rounded-xl\r
-                                            transition\r
-                                            cursor-pointer\r
-                                    `,children:`Presentation`})]})]})]},t)})})]}),e.open&&(0,N.jsx)(`div`,{className:`\r
-            fixed \r
-            inset-0 \r
-            bg-black/70 \r
-            flex \r
-            justify-center \r
-            items-center \r
+                `,children:`Here are some of the projects that I've worked on, feel free to check them out!`})]}),(0,N.jsx)(`div`,{className:`space-y-14`,children:[...ea].reverse().map(e=>(0,N.jsx)(ta,{project:e,onOpenExternal:n},e.id))})]}),e.open&&(0,N.jsx)(`div`,{className:`\r
+            fixed\r
+            inset-0\r
+            bg-black/70\r
+            flex\r
+            justify-center\r
+            items-center\r
             z-50\r
         `,children:(0,N.jsxs)(`div`,{className:`\r
-                bg-zinc-900 \r
-                rounded-2xl \r
-                p-8 \r
-                w-full \r
-                max-w-md \r
-                text-center \r
+                bg-zinc-900\r
+                rounded-2xl\r
+                p-8\r
+                w-full\r
+                max-w-md\r
+                text-center\r
                 shadow-2xl\r
             `,children:[(0,N.jsx)(`h2`,{className:`\r
-                    text-2xl \r
+                    text-2xl\r
                     font-bold\r
                 `,children:`Leaving This Website`}),(0,N.jsx)(`p`,{className:`\r
-                    mt-5 \r
-                    text-gray-400 \r
+                    mt-5\r
+                    text-gray-400\r
                     leading-7\r
                 `,children:`You are about to visit an external website in a new browser tab.`}),(0,N.jsx)(`p`,{className:`\r
-                    mt-3 \r
-                    text-gray-500 \r
-                    text-sm \r
+                    mt-3\r
+                    text-gray-500\r
+                    text-sm\r
                     break-all\r
                 `,children:e.url}),(0,N.jsxs)(`div`,{className:`\r
-                    flex \r
-                    justify-center \r
-                    gap-4 \r
+                    flex\r
+                    justify-center\r
+                    gap-4\r
                     mt-8\r
-                `,children:[(0,N.jsx)(`button`,{onClick:o,className:`\r
-                            px-6 py-3 \r
-                            rounded-xl \r
-                            border \r
-                            border-gray-500 \r
-                            hover:bg-white \r
-                            hover:text-black \r
+                `,children:[(0,N.jsx)(`button`,{onClick:i,className:`\r
+                            px-6 py-3\r
+                            rounded-xl\r
+                            border\r
+                            border-gray-500\r
+                            hover:bg-white\r
+                            hover:text-black\r
                             transition\r
-                    `,children:`Stay Here`}),(0,N.jsx)(`button`,{onClick:a,className:`\r
-                            px-6 \r
-                            py-3 \r
-                            rounded-xl \r
-                            bg-red-600 \r
-                            hover:bg-red-700 \r
+                    `,children:`Stay Here`}),(0,N.jsx)(`button`,{onClick:r,className:`\r
+                            px-6\r
+                            py-3\r
+                            rounded-xl\r
+                            bg-red-600\r
+                            hover:bg-red-700\r
                             transition\r
-                    `,children:`Continue`})]})]})})]})}var Ki=`/fordarrenn/assets/story-BYZBDPdh.jpeg`,qi=[{title:`me`,image:`/fordarrenn/assets/Me-BBT0sI8E.png`},{title:`me_focus`,image:`/fordarrenn/assets/Me_focus-BdZTyGCg.png`}],Ji=`/fordarrenn/assets/uesc1-Bz2LWUYF.jpeg`,Yi=`/fordarrenn/assets/uesc2-DTa30EI3.jpeg`,Xi=`/fordarrenn/assets/ufest1-8IOOwGAB.jpeg`,Zi=`/fordarrenn/assets/ufest2-DTXSZqyJ.jpeg`,Qi=`/fordarrenn/assets/lab1-wxcSps-5.jpeg`,$i=`/fordarrenn/assets/lab3-hXIAX5eZ.jpeg`,ea=`/fordarrenn/assets/lab4-DJEw1eFn.jpeg`,ta=`/fordarrenn/assets/lab5-BoP3RLDU.jpeg`,na=`/fordarrenn/assets/lab6-CO0Tv2GU.jpeg`,ra=`/fordarrenn/assets/buddy1-nsjd0N0m.jpeg`,ia=`/fordarrenn/assets/buddy2-CIVPgGc2.jpeg`,aa=`/fordarrenn/assets/buddy3-OA20iS8Z.jpeg`,oa=`/fordarrenn/assets/buddy4-C1vSErlY.jpeg`,sa=`/fordarrenn/assets/buddy5-DJ5DHlON.jpeg`,ca=`/fordarrenn/assets/buddy6-BuDNJmh3.jpeg`,la=`/fordarrenn/assets/buddy7-ao_3cu9r.jpeg`,L=`/fordarrenn/assets/buddy8-B4oXGlmX.jpeg`,ua=`/fordarrenn/assets/buddy9-CKuXSqnV.jpeg`,da=`/fordarrenn/assets/buddy10-DTf0E8Yn.jpeg`,fa=`/fordarrenn/assets/umnpc1-BjOo112p.jpeg`,pa=`/fordarrenn/assets/umnpc2-Ce4Apiwc.jpeg`,ma=`/fordarrenn/assets/umnpc3-Jxe5seFU.jpeg`,ha=`/fordarrenn/assets/umnpc4-B07_OHpG.jpeg`,ga=`/fordarrenn/assets/umnpc5-CnkJxDF4.jpeg`,_a=`/fordarrenn/assets/umnpc6-SkhQGNik.jpeg`,va=`/fordarrenn/assets/umnpc7-CybCZXz2.jpeg`,ya=`/fordarrenn/assets/mslc1-B8KDpUCF.jpeg`,ba=[{id:1,year:`Aug 2024`,image:Ji,images:[Ji,Yi],title:`Member of Model of United Nations`,organization:`UMN English Student Council`,type:`Student Club`,duration:`August 2024 - May 2025`,description:`Participating in UMN English Student Council. Attending weekly meetings, a forum for research and debate as a fellow delegate of the council.`},{id:2,year:`Sep 2024`,image:Xi,images:[Xi,Zi],title:`Member of Ticketing Division`,organization:`UMN Festival 2024`,type:`University Event`,duration:`September 2024 - May 2025`,description:`Participating in the largest event organizer as a ticketing division member. Responsible to note, track, and sell tickets to people. Dealing with customers and other people was very likely.`},{id:3,year:`May 2025`,image:Qi,images:[Qi,Ii,$i,ea,ta,na],title:`Laboratory Helper`,organization:`UMN Digital Interaction Laboratory`,type:`UMN Informatics Community`,duration:`May 2025 - May 2026`,description:`Becoming a guide and helper during international, domestical, and internal visitation in the laboratory. Responsible for tools demo as well.`},{id:4,year:`Aug 2025`,image:ra,images:[ra,ia,aa,oa,sa,ca,la,L,ua,da,Li],title:`Student Buddy of 2025`,organization:`UMN Student Buddy`,type:`University Marketing Team`,duration:`August 2025 - December 2025`,description:`Becoming a student buddy, an official representative, guide, and buddy to an assigned international student in the university. Responsible to accompany, mediate, and translate the international student.`},{id:5,year:`Aug 2025`,image:fa,images:[fa,pa,ma,ha,ga,_a,va],title:`Coordinator for Finance and Sponsorship`,organization:`UMN Programming Club`,type:`Student Club`,duration:`August 2025 - Now`,description:`Becoming a coordinator for finance and sponsorship at UMN Programming Club. Responsible for budget tracking, financial gathering, and cash flow auditing.`},{id:6,year:`Jan 2026`,image:ya,images:[ya],title:`Teacher`,organization:`Miss Susan Learning Center`,type:`Tutoring Center`,duration:`January 2026 - Now`,description:`Becoming a part-time teacher at Miss Susan Learning Center, BSD. Main subjects: Physics, Mathematics, Basic Programming, and General Science.`}],xa=[`HTML`,`CSS`,`JavaScript`,`Node.js`,`Express`,`Dart`,`Kotlin`,`SQL`,`C`,`C#`,`English`,`Physics`],Sa=[`Currently learning more about frontend architecture and UI polish!`,`Loves world history and vast music tastes!`,`Currently had 3.8 on GPA!`,`Always interested in improving problem-solving and development habits`],Ca=`/fordarrenn/assets/CV_Darren-Bm2eA955.pdf`,wa=`/fordarrenn/assets/Resume_Darren-lR6M0KoX.pdf`;function Ta(){let e=qi.find(e=>e.title===`me`)?.image||``,t=qi.find(e=>e.title===`me_focus`)?.image||``,[n,r]=(0,x.useState)({}),i=e=>{r(t=>{let n=ba[e]?.images?.length||1,r=t[e]||0;return{...t,[e]:(r+1)%n}})},a=e=>{r(t=>{let n=ba[e]?.images?.length||1,r=t[e]||0;return{...t,[e]:(r-1+n)%n}})};return(0,N.jsxs)(`section`,{className:`\r
+                    `,children:`Continue`})]})]})})]})}var ra=`/fordarrenn/assets/story-BYZBDPdh.jpeg`,ia=[{title:`me`,image:`/fordarrenn/assets/Me-BBT0sI8E.png`},{title:`me_focus`,image:`/fordarrenn/assets/Me_focus-BdZTyGCg.png`}],aa=`/fordarrenn/assets/uesc1-Bz2LWUYF.jpeg`,oa=`/fordarrenn/assets/uesc2-DTa30EI3.jpeg`,sa=`/fordarrenn/assets/ufest1-8IOOwGAB.jpeg`,ca=`/fordarrenn/assets/ufest2-DTXSZqyJ.jpeg`,la=`/fordarrenn/assets/lab1-wxcSps-5.jpeg`,L=`/fordarrenn/assets/lab3-hXIAX5eZ.jpeg`,ua=`/fordarrenn/assets/lab4-DJEw1eFn.jpeg`,da=`/fordarrenn/assets/lab5-BoP3RLDU.jpeg`,fa=`/fordarrenn/assets/lab6-CO0Tv2GU.jpeg`,pa=`/fordarrenn/assets/buddy1-nsjd0N0m.jpeg`,ma=`/fordarrenn/assets/buddy2-CIVPgGc2.jpeg`,ha=`/fordarrenn/assets/buddy3-OA20iS8Z.jpeg`,ga=`/fordarrenn/assets/buddy4-C1vSErlY.jpeg`,_a=`/fordarrenn/assets/buddy5-DJ5DHlON.jpeg`,va=`/fordarrenn/assets/buddy6-BuDNJmh3.jpeg`,ya=`/fordarrenn/assets/buddy7-ao_3cu9r.jpeg`,ba=`/fordarrenn/assets/buddy8-B4oXGlmX.jpeg`,xa=`/fordarrenn/assets/buddy9-CKuXSqnV.jpeg`,Sa=`/fordarrenn/assets/buddy10-DTf0E8Yn.jpeg`,Ca=`/fordarrenn/assets/umnpc1-BjOo112p.jpeg`,wa=`/fordarrenn/assets/umnpc2-Ce4Apiwc.jpeg`,Ta=`/fordarrenn/assets/umnpc3-Jxe5seFU.jpeg`,Ea=`/fordarrenn/assets/umnpc4-B07_OHpG.jpeg`,Da=`/fordarrenn/assets/umnpc5-CnkJxDF4.jpeg`,Oa=`/fordarrenn/assets/umnpc6-SkhQGNik.jpeg`,ka=`/fordarrenn/assets/umnpc7-CybCZXz2.jpeg`,Aa=`/fordarrenn/assets/mslc1-B8KDpUCF.jpeg`,ja=[{id:1,year:`Aug 2024`,image:aa,images:[aa,oa],title:`Member of Model of United Nations`,organization:`UMN English Student Council`,type:`Student Club`,duration:`August 2024 - May 2025`,description:`Participating in UMN English Student Council. Attending weekly meetings, a forum for research and debate as a fellow delegate of the council.`},{id:2,year:`Sep 2024`,image:sa,images:[sa,ca],title:`Member of Ticketing Division`,organization:`UMN Festival 2024`,type:`University Event`,duration:`September 2024 - May 2025`,description:`Participating in the largest event organizer as a ticketing division member. Responsible to note, track, and sell tickets to people. Dealing with customers and other people was very likely.`},{id:3,year:`May 2025`,image:la,images:[la,Ii,L,ua,da,fa],title:`Laboratory Helper`,organization:`UMN Digital Interaction Laboratory`,type:`UMN Informatics Community`,duration:`May 2025 - May 2026`,description:`Becoming a guide and helper during international, domestical, and internal visitation in the laboratory. Responsible for tools demo as well.`},{id:4,year:`Aug 2025`,image:pa,images:[pa,ma,ha,ga,_a,va,ya,ba,xa,Sa,Li],title:`Student Buddy of 2025`,organization:`UMN Student Buddy`,type:`University Marketing Team`,duration:`August 2025 - December 2025`,description:`Becoming a student buddy, an official representative, guide, and buddy to an assigned international student in the university. Responsible to accompany, mediate, and translate the international student.`},{id:5,year:`Aug 2025`,image:Ca,images:[Ca,wa,Ta,Ea,Da,Oa,ka],title:`Coordinator for Finance and Sponsorship`,organization:`UMN Programming Club`,type:`Student Club`,duration:`August 2025 - Now`,description:`Becoming a coordinator for finance and sponsorship at UMN Programming Club. Responsible for budget tracking, financial gathering, and cash flow auditing.`},{id:6,year:`Jan 2026`,image:Aa,images:[Aa],title:`Teacher`,organization:`Miss Susan Learning Center`,type:`Tutoring Center`,duration:`January 2026 - Now`,description:`Becoming a part-time teacher at Miss Susan Learning Center, BSD. Main subjects: Physics, Mathematics, Basic Programming, and General Science.`}],Ma=[`HTML`,`CSS`,`JavaScript`,`Node.js`,`Express`,`Dart`,`Kotlin`,`SQL`,`C`,`C#`,`English`,`Physics`],Na=[`Currently learning more about frontend architecture and UI polish!`,`Loves world history and vast music tastes!`,`Currently had 3.8 on GPA!`,`Always interested in improving problem-solving and development habits`],Pa=`/fordarrenn/assets/CV_Darren-Bm2eA955.pdf`,Fa=`/fordarrenn/assets/Resume_Darren-lR6M0KoX.pdf`;function Ia(){let e=ia.find(e=>e.title===`me`)?.image||``,t=ia.find(e=>e.title===`me_focus`)?.image||``,[n,r]=(0,x.useState)({}),i=e=>{r(t=>{let n=ja[e]?.images?.length||1,r=t[e]||0;return{...t,[e]:(r+1)%n}})},a=e=>{r(t=>{let n=ja[e]?.images?.length||1,r=t[e]||0;return{...t,[e]:(r-1+n)%n}})};return(0,N.jsxs)(`section`,{className:`\r
       min-h-screen \r
       bg-black \r
       text-white\r
@@ -508,7 +470,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
         md:grid-cols-2 \r
         gap-20 \r
         items-center\r
-      `,children:[(0,N.jsx)(`img`,{src:Ki,alt:`Any`,draggable:!1,className:`\r
+      `,children:[(0,N.jsx)(`img`,{src:ra,alt:`Any`,draggable:!1,className:`\r
             w-full \r
             rounded-3xl \r
             object-cover \r
@@ -528,7 +490,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
             flex\r
             flex-wrap\r
             gap-3\r
-          `,children:[(0,N.jsx)(`a`,{href:Ca,target:`_blank`,rel:`noopener noreferrer`,className:`\r
+          `,children:[(0,N.jsx)(`a`,{href:Pa,target:`_blank`,rel:`noopener noreferrer`,className:`\r
                 px-6 \r
                 py-3 \r
                 text-sm \r
@@ -543,7 +505,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                 shadow-lg \r
                 text-center\r
                 min-w-30\r
-              `,children:`VIEW CV`}),(0,N.jsx)(`a`,{href:wa,target:`_blank`,rel:`noopener noreferrer`,className:`\r
+              `,children:`VIEW CV`}),(0,N.jsx)(`a`,{href:Fa,target:`_blank`,rel:`noopener noreferrer`,className:`\r
                 px-6 \r
                 py-3 \r
                 text-sm \r
@@ -571,7 +533,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
           mb-16 \r
           text-center\r
           tracking-[3px]\r
-        `,children:`EXPERIENCE`}),ba.map((e,t)=>{let r=Array.isArray(e.images)&&e.images.length>0?e.images:[e.image],o=n[t]||0;return(0,N.jsxs)(`div`,{className:`\r
+        `,children:`EXPERIENCE`}),ja.map((e,t)=>{let r=Array.isArray(e.images)&&e.images.length>0?e.images:[e.image],o=n[t]||0;return(0,N.jsxs)(`div`,{className:`\r
                 relative \r
                 border-l-2 \r
                 border-red-600 \r
@@ -670,7 +632,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
           flex-wrap \r
           justify-center \r
           gap-5\r
-        `,children:xa.map((e,t)=>(0,N.jsx)(`div`,{className:`\r
+        `,children:Ma.map((e,t)=>(0,N.jsx)(`div`,{className:`\r
                 bg-zinc-900 \r
                 px-6 \r
                 py-3 \r
@@ -692,13 +654,13 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
           grid \r
           md:grid-cols-2 \r
           gap-8\r
-        `,children:Sa.map((e,t)=>(0,N.jsx)(`div`,{className:`\r
+        `,children:Na.map((e,t)=>(0,N.jsx)(`div`,{className:`\r
                 bg-zinc-900 \r
                 rounded-2xl \r
                 p-6 border \r
                 border-zinc-800 \r
                 shadow-md\r
-            `,children:e},t))})]})]})}function Ea(){return(0,N.jsx)(`section`,{className:`\r
+            `,children:e},t))})]})]})}function La(){return(0,N.jsx)(`section`,{className:`\r
       min-h-screen\r
       bg-black\r
       text-white\r
@@ -759,11 +721,11 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                     mt-1 \r
                     truncate\r
                     group-hover:text-neutral-400\r
-                  `,children:e.username})]})]},t)})})]})})}function Da(){let{pathname:e}=dt();return(0,x.useEffect)(()=>{document.body.classList.remove(`overflow-hidden`),window.scrollTo({top:0,left:0,behavior:`instant`})},[e]),null}function Oa(){let e=dt();return(0,N.jsxs)(`div`,{className:`
+                  `,children:e.username})]})]},t)})})]})})}function Ra(){let{pathname:e}=dt();return(0,x.useEffect)(()=>{document.body.classList.remove(`overflow-hidden`),window.scrollTo({top:0,left:0,behavior:`instant`})},[e]),null}function za(){let e=dt();return(0,N.jsxs)(`div`,{className:`
         bg-black
         text-white
         min-h-screen
-    `,children:[(0,N.jsx)(Da,{}),(0,N.jsx)(Zn,{}),(0,N.jsx)(`main`,{className:`
+    `,children:[(0,N.jsx)(Ra,{}),(0,N.jsx)(Zn,{}),(0,N.jsx)(`main`,{className:`
           grow
           animate-fade-in
-        `,children:(0,N.jsxs)(Vt,{location:e,children:[(0,N.jsx)(zt,{path:`/`,element:(0,N.jsx)(zi,{})}),(0,N.jsx)(zt,{path:`/projects`,element:(0,N.jsx)(Gi,{})}),(0,N.jsx)(zt,{path:`/about`,element:(0,N.jsx)(Ta,{})}),(0,N.jsx)(zt,{path:`/contact`,element:(0,N.jsx)(Ea,{})})]})},e.pathname),(0,N.jsx)(vr,{})]})}(0,Yn.createRoot)(document.getElementById(`root`)).render((0,N.jsx)(x.StrictMode,{children:(0,N.jsx)(kn,{basename:`/fordarrenn`,children:(0,N.jsx)(Oa,{})})}));
+        `,children:(0,N.jsxs)(Vt,{location:e,children:[(0,N.jsx)(zt,{path:`/`,element:(0,N.jsx)(zi,{})}),(0,N.jsx)(zt,{path:`/projects`,element:(0,N.jsx)(na,{})}),(0,N.jsx)(zt,{path:`/about`,element:(0,N.jsx)(Ia,{})}),(0,N.jsx)(zt,{path:`/contact`,element:(0,N.jsx)(La,{})})]})},e.pathname),(0,N.jsx)(vr,{})]})}(0,Yn.createRoot)(document.getElementById(`root`)).render((0,N.jsx)(x.StrictMode,{children:(0,N.jsx)(kn,{basename:`/fordarrenn`,children:(0,N.jsx)(za,{})})}));
