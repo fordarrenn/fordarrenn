@@ -94,7 +94,7 @@ export const projects = [
     description:
       "A game project called IntoTheVoid, made with Unity, focusing on 3D adventure and horror themes",
     tech: ["Unity", "C#", "Blender", "Animation", "Team Project"],
-    status: "In Progress",
+    status: "Successfully Released",
     github: "https://github.com/fordarrenn/IntoTheVoid",
     demo: "https://darren2umn.itch.io/intothevoid",
     presentation: itvpresent,
